@@ -1,6 +1,12 @@
 # Join
 
-A collaborative Kanban board built as a Multi-Page Application (MPA), developed as part of an agile group project.
+Join is a shared Kanban board for managing tasks and the people assigned to them. Four developers built it as a multi-page web application.
+
+## My contribution
+
+I worked on **contact management**, including the contact list, detail view and mobile navigation. On a small screen, users can open a contact, edit its details and return to the list. The team integrated contacts with task assignments across the board.
+
+**Demo data:** The board and contacts are shared, including in guest mode. Use fictional names and contact details when exploring the app.
 
 ## Tech Stack
 
@@ -26,19 +32,19 @@ A collaborative Kanban board built as a Multi-Page Application (MPA), developed 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/AngeloDevLab/join-3187.git
+   git clone https://github.com/ChristianMulugeta/join-3187.git
    ```
 
 2. Create a Firebase project at [firebase.google.com](https://firebase.google.com)
 
 3. Copy `js/firebase/config.example.js` to `js/firebase/config.js` and fill in your Firebase Realtime Database URL (see `docs/database-setup.md` for the full walkthrough) – **never push `config.js` to the repository**, it's already excluded via `.gitignore`
 
-4. Open `index.html` in your browser – no build step required
+4. Serve the project root with a local web server such as VS Code Live Server and open `index.html`. No build step is required.
 
 ## Project Structure
 
 ```
-join/
+join-3187/
 ├── index.html          # Login / Landing page
 ├── pages/              # All other HTML pages
 │   ├── board.html
@@ -63,7 +69,6 @@ join/
 
 - All users (incl. guest) share the same board and contacts
 - Sensitive data (Firebase credentials etc.) must **not** be pushed to the repository
-- Before submission: add at least 5 tasks and 10 contacts
 - Tested in: Chrome, Firefox, Safari, Edge (latest versions)
 
 ## Tech Decisions
@@ -78,7 +83,7 @@ join/
 
 | Name | Role |
 |---|---|
-| Christian M. | Developer |
+| Christian Mulugeta | Developer · Contact management |
 | Mahad Yussuf Nur | Developer |
 | Louis Juchem | Developer |
 | Angelo Pietsch | Developer |
