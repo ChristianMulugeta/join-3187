@@ -8,6 +8,12 @@ I worked on **contact management**, including the contact list, detail view and 
 
 **Demo data:** The board and contacts are shared, including in guest mode. Use fictional names and contact details when exploring the app.
 
+## Screenshots
+
+![Add contact form filled with fictional contact details](docs/screenshots/contact.webp)
+
+![Empty Kanban board with four task columns](docs/screenshots/board.webp)
+
 ## Tech Stack
 
 - HTML, CSS, JavaScript (Vanilla)
